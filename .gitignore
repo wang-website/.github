@@ -1,0 +1,6 @@
+stats.json
+stats.log
+stats.out
+out/
+__pycache__/
+*.pyc
